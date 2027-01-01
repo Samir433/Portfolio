@@ -7,8 +7,8 @@ import { cn } from "@/app/lib/utils";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Samir Atpadkar | AI Engineer",
-  description: "Portfolio of Samir Atpadkar, a Data Scientist and Generative AI Engineer.",
+  title: "Samir Atpadkar | AI/ML Engineer",
+  description: "Portfolio of Samir Atpadkar, an AI/ML Engineer focused on production backends, generative AI, agentic workflows, and machine learning.",
 };
 
 export default function RootLayout({

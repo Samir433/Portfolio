@@ -17,6 +17,14 @@ export default function About() {
                 <div className="prose dark:prose-invert max-w-none text-lg text-muted-foreground text-center leading-relaxed">
                     <p>{DATA.summary}</p>
                 </div>
+                <div className="mt-8 rounded-xl border border-primary/10 bg-card p-6 text-center">
+                    <h3 className="text-lg font-semibold text-foreground">Education</h3>
+                    <p className="mt-2 font-medium text-foreground">{DATA.education.degree}</p>
+                    <p className="text-muted-foreground">{DATA.education.institution}</p>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                        {DATA.education.period} · {DATA.education.result}
+                    </p>
+                </div>
              </motion.div>
         </div>
     </section>

@@ -1,43 +1,63 @@
-# Portfolio Website
+# Samir Atpadkar — Portfolio
 
-A modern, high-performance portfolio website for a Data Scientist & AI Engineer, built with Next.js 13, Tailwind CSS, and Framer Motion.
+A responsive personal portfolio for an AI/ML Engineer focused on generative AI, agentic workflows, and production backends. The site is built with Next.js App Router, React, TypeScript, Tailwind CSS, and Framer Motion.
 
 ## Features
-- **Modern Stack**: Next.js App Router, React 18, TypeScript.
-- **Styling**: Tailwind CSS with a custom design system.
-- **Animations**: Subtle, professional animations using Framer Motion.
-- **Theming**: Dark/Light mode support.
-- **Responsive**: Mobile-first design.
-- **SEO Optimized**: Metadata and semantic HTML.
 
-## Getting Started
+- Portfolio sections for profile, experience, skills, projects, coding profiles, and contact.
+- Responsive layout with dark and light themes.
+- Reusable UI components and animated sections.
+- Static assets, including the portfolio resume, served from `public/`.
 
-1. **Install dependencies**:
-   ```bash
-   npm install
-   ```
+## Requirements
 
-2. **Run development server**:
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Node.js and npm.
 
-3. **Build for production**:
-   ```bash
-   npm run build
-   ```
+## Getting started
+
+```bash
+git clone https://github.com/Samir433/Portfolio.git
+cd Portfolio
+npm ci
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the site.
+
+## Available commands
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the local development server. |
+| `npm run lint` | Run the Next.js lint command. |
+| `npm run build` | Create a production build. |
+| `npm start` | Serve the production build locally. |
+
+There is currently no test script configured in `package.json`.
+
+## Project structure
+
+```text
+app/
+  components/
+    sections/   Page sections
+    ui/         Reusable interface components
+  lib/
+    data.ts     Portfolio profile, experience, skills, and projects
+    utils.ts    Shared utilities
+  page.tsx      Home page composition
+  layout.tsx    Root layout, metadata, fonts, and theme provider
+public/         Static images, icons, and resume
+```
+
+## Updating portfolio content
+
+Edit [`app/lib/data.ts`](./app/lib/data.ts) to update profile details, social links, education, experience, skills, projects, and achievements. Update the relevant section component under `app/components/sections/` when changing how that content is presented. Replace `public/Resume.pdf` with the current resume and `public/profile.jpg` with an optimized square portrait; the hero section uses these paths. Put other static files in `public/` and reference them from the site root.
 
 ## Deployment
 
-The project is optimized for deployment on [Vercel](https://vercel.com).
-Simply import the repository and deploy.
+The project has a Netlify Next.js configuration in `netlify.toml` and can also be deployed to a Next.js-compatible host such as Vercel. Run `npm run build` to check a production build before deploying.
 
-## Structure
-- `/app`: Main application code (App Router)
-  - `/components`: Reusable UI and Section components
-  - `/lib`: Utilities and Data layer
-- `/public`: Static assets (Images, Resume)
+## Instructions for AI coding tools
 
-## Customization
-Edit `app/lib/data.ts` to update profile information, projects, and skills.
+Read [`AGENTS.md`](./AGENTS.md) before making changes. It contains the shared project conventions and validation guidance. Claude and GitHub Copilot instruction files refer back to those shared instructions. [`.agents/AGENTS.md`](./.agents/AGENTS.md) defines documentation update requirements, and [`.agents/README.md`](./.agents/README.md) lists the available agent entry points.

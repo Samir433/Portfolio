@@ -1,11 +1,17 @@
-import { Github, Linkedin, Code, Database, Brain, Cloud, Terminal, Monitor, MessageSquare, Video, FileText, Car } from "lucide-react";
+import { Code, Database, Brain, Cloud, Terminal, Monitor, MessageSquare, Video, FileText, Car } from "lucide-react";
 
 export const DATA = {
   name: "Samir Atpadkar",
-  role: "Data Scientist | Generative AI Engineer",
-  tagline: "Building scalable AI solutions, LLM pipelines, and production-grade data systems.",
-  summary: "Data Scientist and Generative AI Engineer with a strong foundation in building production-ready applications using LLMs, NLP, and Deep Learning. Experienced in deploying scalable solutions on Azure and optimizing ML pipelines. Passionate about solving complex problems through code, with a track record in competitive programming and hackathons.",
-  email: "samatpadkar183@gmail.com", // Placeholder inferred or standard
+  role: "AI/ML Engineer | Generative AI & Agentic AI",
+  tagline: "Building production-grade Python backends, LLM applications, RAG pipelines, agentic workflows, and ML forecasting systems.",
+  summary: "AI/ML Engineer with 1.5+ years of full-time experience, plus internships and part-time AI/ML work, building production-grade Python backends, LLM applications, RAG pipelines, agentic workflows, and ML forecasting systems. Skilled in Python, FastAPI, LangChain, LangGraph, MCP, SQL, Azure, and GCP, with a focus on scalable backend development.",
+  email: "samatpadkar183@gmail.com",
+  education: {
+    institution: "Bharati Vidyapeeth's College of Engineering, Pune, India",
+    degree: "B.E. Computer Engineering",
+    period: "Dec 2021 – Jun 2025",
+    result: "8.7/10",
+  },
   social: {
     github: "https://github.com/Samir433",
     linkedin: "https://www.linkedin.com/in/samir-atpadkar-199233235/",
@@ -15,70 +21,70 @@ export const DATA = {
   },
   skills: [
     {
-      category: "Programming",
-      items: ["Python", "Java", "SQL"],
-      icon: Terminal,
-    },
-    {
-      category: "Machine Learning & AI",
-      items: ["Machine Learning", "Deep Learning", "NLP", "CNN", "RNN", "BERT", "GPT", "LLMs"],
+      category: "Generative & Agentic AI",
+      items: ["LLMs", "RAG", "Prompt Engineering", "LangChain", "LangGraph", "MCP", "LangSmith", "Tool Calling", "Vector Search"],
       icon: Brain,
     },
     {
-      category: "Generative AI",
-      items: ["OpenAI API", "LangChain", "LangGraph", "Transformers"],
-      icon: MessageSquare,
+      category: "Languages & Backend",
+      items: ["Python", "SQL", "FastAPI", "REST APIs", "Flask"],
+      icon: Terminal,
     },
     {
       category: "Cloud & DevOps",
-      items: ["Azure (AI-102)", "APIs", "Deployment", "Scalability"],
+      items: ["Azure", "GCP", "Docker", "CI/CD", "GitHub Actions"],
       icon: Cloud,
     },
     {
-      category: "Data & Visualization",
-      items: ["Pandas", "Power BI", "Tableau"],
-      icon: Monitor,
+      category: "Machine Learning & Data",
+      items: ["Machine Learning", "Deep Learning", "NLP", "Time-Series Forecasting", "TensorFlow", "Scikit-learn", "Hugging Face"],
+      icon: Code,
     },
     {
-      category: "Databases",
-      items: ["MySQL", "MongoDB"],
+      category: "Databases & Vector Search",
+      items: ["PostgreSQL", "MySQL", "SQLite", "Astra DB", "FAISS", "Pinecone", "Chroma DB"],
       icon: Database,
+    },
+    {
+      category: "Developer Tools",
+      items: ["Git", "GitHub", "Claude Code", "Cursor", "GitHub Copilot", "VS Code"],
+      icon: Monitor,
     },
   ],
   experience: [
     {
       company: "Rudder Analytics",
-      role: "Associate Analyst (AI Engineer)",
-      period: "Jan 2025 – Present",
-      description: "Designing Agentic AI systems using LangChain & LangGraph. Contributed to Fulfil SQL Agent with critique nodes and performed Demand Planning using SARIMAX on GCP data. Previously trained on advanced analytics and AI methodologies.",
+      role: "AI/ML Engineer (Associate Analyst)",
+      period: "Oct 2025 – Present",
+      description: "Led FastAPI backend development and solution architecture for an AI demand planning platform serving two e-commerce clients. Built SKU-level SARIMAX forecasting and AI-driven buy recommendations, safety stock, and overstock alerts, reducing overstock inventory by about 20–25%. Containerized and deployed across production and development through GitHub Actions CI/CD. Also built a schema-aware, multi-agent natural-language-to-SQL application with critique, validation, and correction workflows.",
     },
     {
-      company: "Outlier AI",
-      role: "LLM Trainer & Senior Reviewer",
-      period: "Jan 2025 – Jul 2025",
-      description: "Evaluated and enhanced LLM performance across Python, SQL, and ML/DL, ensuring technical accuracy and ethical AI standards.",
+      company: "Rudder Analytics",
+      role: "Analyst Trainee",
+      period: "Jan 2025 – Sep 2025",
+      description: "Built hands-on AI/ML projects across Python, NLP, RAG, vector databases, LangChain, LangGraph, and LLMs on Azure and GCP.",
     },
     {
-        company: "Ind. Meteorological Dept.",
-        role: "Project Intern",
-        period: "Aug 2024 – Jun 2025",
-        description: "Analyzed 30 years of radiation data. Selected Prophet model for accurate time series forecasting after experimenting with LSTM and SVM.",
+      company: "India Meteorological Department (Government of India)",
+      role: "Machine Learning Research Intern",
+      period: "Aug 2024 – Dec 2024",
+      description: "Collected and preprocessed 20 years of data from three radiation stations, analyzed meteorological correlations, and validated six machine-learning models—including Linear Regression, LSTM, and Prophet—for station-specific forecasts.",
     },
     {
       company: "TechEnhance",
       role: "AI/ML Intern",
-      period: "Oct 2024 – Nov 2024",
-      description: "Built a RAG application using OpenAI & AstraDB, deployed via Azure App Service.",
-    }
+      period: "Oct 2024 – Dec 2024",
+      description: "Developed and deployed a LangChain RAG chatbot on Azure Web App with CI/CD to process PDF, PPT, and DOCX files; added a custom JSON interaction feature.",
+    },
   ],
   projects: [
     {
       title: "Hiring Assistant Chatbot",
-      description: "AI-powered interview preparation chatbot using Llama-3.3-70B. Generates custom questions based on candidate experience (0-3+ years) and tech stack. Captures answers and provides review summaries.",
-      tech: ["Llama-3.3-70B", "Azure", "NLP", "Python"],
+      description: "Generative AI interview-preparation chatbot built with Llama 3 that creates role-specific questions from candidate experience. Deployed on Azure through GitHub Actions CI/CD, with 95% reported relevance for generated questions.",
+      tech: ["Llama 3", "Groq", "Embeddings", "Python", "Streamlit", "Azure"],
       github: "https://github.com/Samir433/Hiring_Assistant_Bot",
       icon: MessageSquare,
-      impact: "Streamlined interview prep with scalable, experience-based logic."
+      impact: "Achieved 95% question relevance in the reported evaluation."
     },
     {
       title: "WhatsApp Chat Analysis",
@@ -90,11 +96,11 @@ export const DATA = {
     },
     {
       title: "YouTube RAG Chatbot",
-      description: "Retrieval-Augmented Generation system allowing users to chat with YouTube video content. Efficient context retrieval for accurate answers.",
-      tech: ["RAG", "LLM", "Vector DB"],
+      description: "RAG application that answers questions about YouTube videos using MiniLM embeddings, FAISS retrieval, and Gemma, with LangSmith tracing to investigate retrieval quality.",
+      tech: ["Python", "LangChain", "FAISS", "MiniLM", "Gemma", "LangSmith"],
       github: "https://github.com/Samir433/YouTubeRAGChatbot",
       icon: Video,
-      impact: "Enhanced information accessibility from video content."
+      impact: "Makes information in video content searchable through grounded question answering."
     },
     {
       title: "PDF Chatbot",
@@ -114,9 +120,9 @@ export const DATA = {
     },
   ],
   achievements: [
-    "Smart India Hackathon – 3rd Position",
-    "400+ LeetCode problems solved",
-    "Azure AI & Fundamentals certified",
-    "Production-level Azure deployments",
+    "LeetCode: 1,735+ max rating, 300+ DSA problems solved, top 10% globally",
+    "Published an IEEE research paper on NLP and Transformer architectures",
+    "Microsoft Azure Fundamentals (AZ-900) and Azure AI Fundamentals (AI-900)",
+    "Generative AI training through AWS and Udemy",
   ]
 };

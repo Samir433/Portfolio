@@ -1,0 +1,1 @@
+Follow the repository-wide project instructions in [`AGENTS.md`](../AGENTS.md) and the documentation update requirements in [`.agents/AGENTS.md`](../.agents/AGENTS.md). Keep changes consistent with the existing architecture and validate code changes with the available npm scripts when practical.
