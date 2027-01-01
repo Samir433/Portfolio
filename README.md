@@ -6,7 +6,8 @@ A responsive personal portfolio for an AI/ML Engineer focused on generative AI, 
 
 - Portfolio sections for profile, experience, skills, projects, coding profiles, and contact.
 - Responsive layout with dark and light themes.
-- Reusable UI components and animated sections.
+- Scroll-triggered reveals, a reading-progress indicator, and responsive hover/press feedback.
+- Reusable UI components with reduced-motion support.
 - Static assets, including the portfolio resume, served from `public/`.
 
 ## Requirements

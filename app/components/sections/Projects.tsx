@@ -9,31 +9,35 @@ import Link from 'next/link';
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-24 px-6 bg-secondary/30">
+    <section id="projects" className="relative overflow-hidden bg-secondary/30 px-6 py-20 sm:py-24">
         <div className="max-w-7xl mx-auto">
              <motion.div
                 initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                className="text-center mb-16"
+                whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.65, ease: 'easeOut' }}
+                className="mb-12 text-center sm:mb-16"
              >
-                <h2 className="text-3xl font-bold tracking-tight mb-4">Featured Projects</h2>
-                <p className="text-muted-foreground max-w-2xl mx-auto">
-                    A selection of projects demonstrating scalable AI solutions and real-world impact.
+                <p className="section-kicker mb-3">04 / Selected work</p>
+                <h2 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl">Featured Projects</h2>
+                <p className="mx-auto max-w-2xl text-muted-foreground">
+                    A selection of projects demonstrating practical AI, thoughtful engineering, and measurable impact.
                 </p>
              </motion.div>
 
-             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+             <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-8">
                 {DATA.projects.map((project, index) => (
                     <motion.div
-                        key={index}
-                        initial={{ opacity: 0, y: 20 }}
+                        key={project.title}
+                        initial={{ opacity: 0, y: 28, scale: 0.98 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: index * 0.1 }}
+                        whileHover={{ y: -6 }}
+                        whileTap={{ scale: 0.995 }}
+                        viewport={{ once: true, amount: 0.15 }}
+                        transition={{ type: 'spring', stiffness: 100, damping: 20, delay: index * 0.07 }}
                         className="flex"
                     >
-                        <Card className="flex flex-col h-full w-full hover:shadow-xl transition-all border-primary/10 bg-card">
+                        <Card className="flex h-full w-full flex-col border-primary/10 bg-card/90">
                             <CardHeader>
                                 <div className="flex justify-between items-start">
                                     <div className="space-y-1">
@@ -42,7 +46,7 @@ export default function Projects() {
                                             {project.description}
                                         </CardDescription>
                                     </div>
-                                    <div className="p-2 bg-primary/10 rounded-lg text-primary shrink-0">
+                                    <div className="shrink-0 rounded-xl bg-primary/10 p-3 text-primary transition-transform duration-300 group-hover:rotate-3">
                                         <project.icon className="h-6 w-6" />
                                     </div>
                                 </div>
@@ -58,20 +62,20 @@ export default function Projects() {
                                         ))}
                                     </div>
                                 </div>
-                                <div className="bg-primary/5 p-3 rounded-lg border border-primary/10">
-                                    <p className="text-sm font-medium text-primary">
+                                <div className="rounded-xl border border-primary/10 bg-primary/5 p-4">
+                                    <p className="text-sm font-semibold text-primary">
                                         Impact: <span className="text-foreground font-normal">{project.impact}</span>
                                     </p>
                                 </div>
                             </CardContent>
                             <CardFooter className="pt-0">
-                                <Link href={project.github} target="_blank" className="w-full">
-                                    <Button className="w-full gap-2 group">
-                                        <Github className="h-4 w-4" />
-                                        View Code
-                                        <ExternalLink className="h-4 w-4 opacity-50 group-hover:opacity-100 transition-opacity" />
-                                    </Button>
-                                </Link>
+                                <Button asChild className="group w-full gap-2">
+                                    <Link href={project.github} target="_blank" rel="noopener noreferrer">
+                                      <Github className="h-4 w-4" />
+                                      View Code
+                                      <ExternalLink className="h-4 w-4 opacity-50 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
+                                    </Link>
+                                </Button>
                             </CardFooter>
                         </Card>
                     </motion.div>

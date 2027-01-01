@@ -28,22 +28,23 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 px-6 bg-secondary/30">
+    <section id="contact" className="bg-secondary/30 px-6 py-20 sm:py-24">
        <div className="max-w-4xl mx-auto">
           <motion.div 
              initial={{ opacity: 0, y: 20 }}
              whileInView={{ opacity: 1, y: 0 }}
-             viewport={{ once: true }}
+             viewport={{ once: true, amount: 0.2 }}
              className="text-center mb-12"
           >
-             <h2 className="text-3xl font-bold tracking-tight mb-4">Get in Touch</h2>
-             <p className="text-muted-foreground">
+             <p className="section-kicker mb-3">06 / Say hello</p>
+             <h2 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl">Get in Touch</h2>
+             <p className="mx-auto max-w-xl text-muted-foreground">
                 Interested in collaborating or hiring? Reach out directly.
              </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-8">
-             <Card>
+          <div className="grid gap-6 md:grid-cols-2 md:gap-8">
+             <Card className="bg-card/85">
                 <CardHeader>
                     <CardTitle>Contact Information</CardTitle>
                 </CardHeader>
@@ -55,7 +56,7 @@ export default function Contact() {
                         </a>
                     </div>
                     
-                    <Button variant="outline" className="w-full gap-2" onClick={copyEmail}>
+                    <Button variant="outline" className="w-full gap-2" onClick={copyEmail} aria-live="polite">
                         {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
                         {copied ? "Copied" : "Copy Email"}
                     </Button>
@@ -73,7 +74,7 @@ export default function Contact() {
                 </CardContent>
              </Card>
 
-             <Card>
+             <Card className="bg-card/85">
                 <CardHeader>
                     <CardTitle>Send a Message</CardTitle>
                 </CardHeader>

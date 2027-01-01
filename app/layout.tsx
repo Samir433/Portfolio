@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/app/components/theme-provider";
 import { cn } from "@/app/lib/utils";
+import { MotionConfig } from "framer-motion";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
@@ -19,14 +20,16 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={cn(inter.variable, "bg-background min-h-screen font-sans antialiased")}>
-        <ThemeProvider
+        <MotionConfig reducedMotion="user">
+          <ThemeProvider
             attribute="class"
             defaultTheme="dark"
             enableSystem
             disableTransitionOnChange
-        >
-          {children}
-        </ThemeProvider>
+          >
+            {children}
+          </ThemeProvider>
+        </MotionConfig>
       </body>
     </html>
   );

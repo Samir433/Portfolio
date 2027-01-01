@@ -12,6 +12,11 @@ export const DATA = {
     period: "Dec 2021 – Jun 2025",
     result: "8.7/10",
   },
+  highlights: [
+    { value: "1.5+", label: "years full-time" },
+    { value: "20–25%", label: "less overstock" },
+    { value: "300+", label: "DSA problems" },
+  ],
   social: {
     github: "https://github.com/Samir433",
     linkedin: "https://www.linkedin.com/in/samir-atpadkar-199233235/",
@@ -54,7 +59,7 @@ export const DATA = {
   experience: [
     {
       company: "Rudder Analytics",
-      role: "AI/ML Engineer (Associate Analyst)",
+      role: "AI/ML Engineer",
       period: "Oct 2025 – Present",
       description: "Led FastAPI backend development and solution architecture for an AI demand planning platform serving two e-commerce clients. Built SKU-level SARIMAX forecasting and AI-driven buy recommendations, safety stock, and overstock alerts, reducing overstock inventory by about 20–25%. Containerized and deployed across production and development through GitHub Actions CI/CD. Also built a schema-aware, multi-agent natural-language-to-SQL application with critique, validation, and correction workflows.",
     },
