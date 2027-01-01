@@ -95,23 +95,6 @@ export default function About() {
             </div>
           </Card>
 
-          <div className="relative mt-4 grid grid-cols-2 gap-4">
-            {DATA.highlights.slice(0, 2).map((highlight, index) => (
-              <motion.div
-                key={highlight.label}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.25 + index * 0.1, duration: 0.45 }}
-                className="glass-panel rounded-2xl p-4 sm:p-5"
-              >
-                <p className="text-2xl font-bold tracking-tight text-gradient sm:text-3xl">
-                  {highlight.value}
-                </p>
-                <p className="mt-1 text-sm text-muted-foreground">{highlight.label}</p>
-              </motion.div>
-            ))}
-          </div>
         </motion.div>
       </div>
     </section>
